@@ -1,6 +1,6 @@
 # Can You Judge a Steam Game by Its Cover?
 
-Jihwan Kim (jk4908), sole student author. COMS W4995 010, Deep Learning for Computer Vision, Columbia University.
+Deep Learning for Computer Vision
 
 This project estimates the percentage of positive Steam reviews for released games. A frozen ImageNet ResNet18 encodes each header. A separate branch encodes developer, genre and price. The experiment compares cover-only, metadata-only and combined regressors on identical held-out games.
 
