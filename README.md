@@ -27,6 +27,12 @@ For a new game, supply a JPEG or PNG and a UTF-8 JSON file like `examples/guardi
 python scripts/predict.py --header my_header.jpg --metadata my_game.json
 ```
 
+## macOS certificate error on first run
+If the first demo run fails with SSL: CERTIFICATE_VERIFY_FAILED while downloading the ResNet-18 weights, and you installed Python 3.12 from python.org, run the following command in Terminal. Once it finishes, run the demo again.
+``` sh
+/Applications/Python 3.12/Install Certificates.command
+```
+
 ## Read or reproduce the experiment
 
 Open `Steam_Cover_Experiment.ipynb` in Jupyter from the project root. The executed notebook includes metrics, plots and four visual error cases. The supplied cache supports offline analysis and refitting after dependency installation. The image encoder is only needed when computing new embeddings from pixels. Original store asset URLs and checksums are in the data files. Cover artwork belongs to the respective rights holders.
