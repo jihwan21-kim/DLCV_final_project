@@ -1,0 +1,11 @@
+{
+  "source": "https://huggingface.co/datasets/FronkonGames/steam-games-dataset/resolve/3466fde01ee75553ad9cfa3f67a84f3969ae7694/data/train-00000-of-00001.parquet",
+  "revision": "3466fde01ee75553ad9cfa3f67a84f3969ae7694",
+  "parquet_sha256": "775b17f2a5a52b96a8441739cd0dd4939916335b6edeebbfc4a1b238388c5a77",
+  "as_of": "2026-12-07",
+  "rows": 124146,
+  "duplicate_app_ids": 0,
+  "valid_rows": 124146,
+  "candidates_300": 13768,
+  "candidates_1000": 7207
+}
