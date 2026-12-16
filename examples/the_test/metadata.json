@@ -1,0 +1,14 @@
+{
+  "name": "The Test",
+  "developers": [
+    "Randumb Studios"
+  ],
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie",
+    "RPG",
+    "Simulation"
+  ],
+  "price": 1.59
+}
