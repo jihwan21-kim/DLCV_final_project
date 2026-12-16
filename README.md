@@ -31,7 +31,7 @@ python scripts/predict.py --header my_header.jpg --metadata my_game.json
 
 Open `Steam_Cover_Experiment.ipynb` in Jupyter from the project root. The executed notebook includes metrics, plots and four visual error cases. The supplied cache supports offline analysis and refitting after dependency installation. The image encoder is only needed when computing new embeddings from pixels. Original store asset URLs and checksums are in the data files. Cover artwork belongs to the respective rights holders.
 
-The editable ICML 2027 report source and figures are in `paper/`. Build in that directory with `tectonic report.tex` or `latexmk -pdf report.tex`. The presenter script with timestamps is in `presentation/Narration.md`. Full raw catalog and original image downloads are reproducible using the instructions below.
+Full raw catalog and original image downloads are reproducible using the instructions below.
 
 ## Findings
 The primary comparison uses 7,158 games with at least 1,000 reviews, including 1,074 test games. Test MAE was 9.454 points for the training mean, 8.717 for the cover alone, 8.298 for metadata and 8.323 for the combined model. The paired gain for adding artwork was −0.024 points (95% bootstrap interval −0.243 to +0.213). Shuffling the combined model’s test covers raised MAE to 9.078. The expanded and developer-disjoint cohorts also have paired intervals that include zero.
