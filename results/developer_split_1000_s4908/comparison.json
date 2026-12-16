@@ -1,0 +1,14 @@
+{
+  "threshold": 1000,
+  "split": "developer_split",
+  "seed": 4908,
+  "n_train": 5011,
+  "n_validation": 1074,
+  "n_test": 1073,
+  "gain": -0.14772829381776537,
+  "ci_low": -0.36565563795067874,
+  "ci_high": 0.07094334485579538,
+  "n_bootstrap": 2000,
+  "train_target_mean": 83.38610087623617,
+  "test_target_mean": 83.19831868297933
+}
